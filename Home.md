@@ -1,1 +1,1 @@
-Welcome to the node.bcrypt.js wiki!
+For help with installing bcrypt on windows see the [[windows support]] page
