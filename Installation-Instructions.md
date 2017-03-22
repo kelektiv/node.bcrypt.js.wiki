@@ -59,3 +59,14 @@ Make sure all dependencies are installed with this command, and then proceed wit
 ````bash
 yum install -y gcc-c++ make
 ````
+
+### Microsoft Windows (w/o Visual Studio)
+Tested on:
+ - Windows 7 64Bit Professional (Service Pack 1)
+ - Windows 10 64Bit Professional (Version 1607)
+
+Open powershell with administrator privileges and run this command, then proceed with bcrypt installation
+````bash
+npm install --global --production windows-build-tools
+````
+
