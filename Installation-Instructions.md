@@ -4,6 +4,13 @@ We try to offer pre-built libraries for some platforms, but they are not always 
 
 However, if the pre-compiled libraries are not yet available, or if you are willing to contribute to this library, you need to follow the instructions on this page.
 
+**Note:**
+If precompiled binaries are not available, you will see an error like this:
+
+    node-pre-gyp ERR! Tried to download(404): https://github.com/kelektiv/node.bcrypt.js/releases/download/v1.0.2/bcrypt_lib-v1.0.2-node-v48-linux-x64.tar.gz
+
+This is _not an error_, `npm install` just falls back to compile from source, so it requires you to install a compiler. It is this part most users are facing errors. _Make sure you have Python 2, a C++ compiler, and a make system installed._
+
 The instructions in this page are not exhaustive and do not cover all platforms and distributions. If you get `bcrypt` installed on a platform not listed here, please edit this page and add your steps.
 
 ## Linux
