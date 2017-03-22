@@ -8,6 +8,9 @@ The instructions in this page are not exhaustive and do not cover all platforms 
 
 ## Linux
 Linux machines come with a large variety of flavors and distributions. We only have instructions for the most commonly used distributions. However, you are welcome to contribute instructions for your distribution.
+
+*Note: In all cases, NodeJS 6.x and 7.x were installed from [NodeSource repositories](https://nodejs.org/en/download/package-manager).*
+
 ### Ubuntu (and derivatives - Elementary, Linux Mint etc.)
 Tested on:
 - Ubuntu 16.04.2 "Xenial Xerus" x64 (fresh install on AWS, Digital Ocean, Ubuntu Server ISO, Ubuntu desktop)
@@ -19,4 +22,33 @@ Tested on:
 This one liner should make sure all required packages are installed:
 ````bash
 sudo apt-get install -y build-essential python
+````
+### Fedora
+Tested on:
+- Fedora 25 Workstation x64 (booted from Live CD, equivalent to fresh install)
+- Fedora 25 Server x64 (fresh install on DigitalOcean)
+
+* `gcc-c++` - In order to install a compiler chain to compile the node modules.
+* `make` - To run the generated Makefile by node-gyp, which invokes compilers in order
+* `python` - Fedora Workstation come with the required version of python installed. In Fedora server, installing NodeJS also installs the required version  of python
+
+````bash
+dnf install gcc-c++ make
+````
+
+### RHEL and CentOS
+Tested on:
+- CentOS 6.8
+- CentOS 7.3
+- RHEL 7.2
+
+Derivatives like Amazon Linux and Oracle Linux should also work with these instructions as they mirror RHEL very closely. There have been reports of Amazon Linux working.
+
+* `gcc-c++` - In order to install a compiler chain to compile the node modules.
+* `make` - To run the generated Makefile by node-gyp, which invokes compilers in order
+* `python` - RHEL and CentOS come with the required version of python installed
+
+Make sure all dependencies are installed with this command, and then proceed with bcrypt installation
+````bash
+yum install -y gcc-c++ make
 ````
