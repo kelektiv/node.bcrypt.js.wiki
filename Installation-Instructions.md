@@ -69,4 +69,13 @@ Open powershell with administrator privileges and run this command, then proceed
 ````bash
 npm install --global --production windows-build-tools
 ````
+### Docker
+*Note: Only tested against [official NodeJS images](https://hub.docker.com/_/node/) except the alpine variant. Instructions will be different for any other image.*
+
+Official Docker images (except the alpine version) for NodeJS contain all build dependencies, you just need to add python to your Docker.
+
+Add the following lines before any `npm install`
+```
+RUN apt-get update && apt-get install python
+```
 
