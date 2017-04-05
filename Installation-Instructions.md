@@ -13,12 +13,19 @@ This is _not an error_, `npm install` just falls back to compile from source, so
 
 The instructions in this page are not exhaustive and do not cover all platforms and distributions. If you get `bcrypt` installed on a platform not listed here, please edit this page and add your steps.
 
-## Linux
+1. [Linux](#linux)
+   1. [Ubuntu and derivatives (Linux Mint, Elementary OS etc.)](#ubuntu-and-derivatives---elementary-linux-mint-etc)
+   2. [Fedora](#fedora)
+   3. [RHEL and derivatives (CentOS, Amazon Linux, Oracle Linux etc.)](#rhel-and-centos)
+2. [Microsoft Windows](#microsoft-windows)
+3. [Docker](#docker)
+
+# Linux
 Linux machines come with a large variety of flavors and distributions. We only have instructions for the most commonly used distributions. However, you are welcome to contribute instructions for your distribution.
 
 *Note: In all cases, NodeJS 6.x and 7.x were installed from [NodeSource repositories](https://nodejs.org/en/download/package-manager).*
 
-### Ubuntu (and derivatives - Elementary, Linux Mint etc.)
+## Ubuntu (and derivatives - Elementary, Linux Mint etc.)
 Tested on:
 - Ubuntu 16.04.2 "Xenial Xerus" x64 (fresh install on AWS, Digital Ocean, Ubuntu Server ISO, Ubuntu desktop)
 - Elementary OS 0.4 "Loki" x64 (based on Ubuntu 16.04.1)
@@ -30,7 +37,7 @@ This one liner should make sure all required packages are installed:
 ````bash
 sudo apt-get install -y build-essential python
 ````
-### Fedora
+## Fedora
 Tested on:
 - Fedora 25 Workstation x64 (booted from Live CD, equivalent to fresh install)
 - Fedora 25 Server x64 (fresh install on DigitalOcean)
@@ -43,7 +50,7 @@ Tested on:
 dnf install gcc-c++ make
 ````
 
-### RHEL and CentOS
+## RHEL and CentOS
 Tested on:
 - CentOS 6.8
 - CentOS 7.3
@@ -60,7 +67,7 @@ Make sure all dependencies are installed with this command, and then proceed wit
 yum install -y gcc-c++ make
 ````
 
-### Microsoft Windows (w/o Visual Studio)
+# Microsoft Windows
 Tested on:
  - Windows 7 64Bit Professional (Service Pack 1)
  - Windows 10 64Bit Professional (Version 1607)
@@ -69,7 +76,7 @@ Open powershell with administrator privileges and run this command, then proceed
 ````bash
 npm install --global --production windows-build-tools
 ````
-### Docker
+# Docker
 *Note: Only tested against [official NodeJS images](https://hub.docker.com/_/node/) except the alpine variant. Instructions will be different for any other image.*
 
 Tested on:
