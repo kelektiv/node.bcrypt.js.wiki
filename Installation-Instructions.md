@@ -72,10 +72,9 @@ npm install --global --production windows-build-tools
 ### Docker
 *Note: Only tested against [official NodeJS images](https://hub.docker.com/_/node/) except the alpine variant. Instructions will be different for any other image.*
 
-Official Docker images (except the alpine version) for NodeJS contain all build dependencies, you just need to add python to your Docker.
+Tested on:
+ - node:7.8
+ - node:6.10
 
-Add the following lines before any `npm install`
-```
-RUN apt-get update && apt-get install python
-```
+Official Docker images (except the alpine version) for NodeJS contain all build dependencies, you need not to do anything special.
 
