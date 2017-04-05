@@ -30,12 +30,13 @@ Tested on:
 - Ubuntu 16.04.2 "Xenial Xerus" x64 (fresh install on AWS, Digital Ocean, Ubuntu Server ISO, Ubuntu desktop)
 - Elementary OS 0.4 "Loki" x64 (based on Ubuntu 16.04.1)
 
-* `build-essential` - In order to install a compiler chain to compile the node modules.
+* `g++` - In order to install a compiler chain to compile the node modules.
+* `make` - Part of compiler toolchain.
 * `python` (for server images, desktop images come with `python` installed) - 16.04 server defaults to python 3 so does not come with python 2. However, `node-gyp` requires python 2 to be installed.
 
 This one liner should make sure all required packages are installed:
 ````bash
-sudo apt-get install -y build-essential python
+sudo apt-get install -y g++ make python
 ````
 ## Fedora
 Tested on:
