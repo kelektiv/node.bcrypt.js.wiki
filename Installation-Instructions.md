@@ -36,7 +36,7 @@ Tested on:
 
 This one liner should make sure all required packages are installed:
 ````bash
-sudo apt-get install -y g++ make python
+sudo apt-get install -y build-essential python
 ````
 ## Fedora
 Tested on:
