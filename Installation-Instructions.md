@@ -86,3 +86,19 @@ Tested on:
 
 Official Docker images (except the alpine version) for NodeJS contain all build dependencies, you need not to do anything special.
 
+## Alpine Linux based images
+
+You need the following packages:
+* builds-deps
+* build-base
+* python
+
+```bash
+apk --no-cache add --virtual builds-deps build-base python
+```
+We recommend using no-cache and virtual, in order to keep the resulting container size same.
+
+Alpine linux based images _use musl libc_ instead of the standard glibc and thus are _not compatible with compiled binaries_. node-pre-gyp currently does not test the pre-compiled binaries to be ABI-compatible and thus you may see segfaults. We are working to resolve this issue.
+
+As a workaround, In alpine based images, force recompiling the bcrypt native addon after a npm install with this command: `npm rebuild bcrypt --build-from-source`.
+
