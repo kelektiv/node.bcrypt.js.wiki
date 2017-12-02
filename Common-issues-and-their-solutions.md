@@ -1,0 +1,1 @@
+Before reporting an issue, please this page for most common errors and their solutions.
