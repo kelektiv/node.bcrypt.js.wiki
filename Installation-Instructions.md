@@ -102,3 +102,15 @@ Alpine linux based images _use musl libc_ instead of the standard glibc and thus
 
 As a workaround, In alpine based images, force recompiling the bcrypt native addon after a npm install with this command: `npm rebuild bcrypt --build-from-source`.
 
+# AWS Elastic Beanstalk
+
+When deploying to Elastic Beanstalk running Node 8.x, `node-gyp` doesn't have sufficient permissions to write to the `tmp` directory. `bcrypt` won't install and the application deployment will fail.
+
+A workaround is to add a `.npmrc` file to the root of your project that will force `node-gyp` to run as root and allow the installation to complete. File contents for `.npmrc`:
+
+```
+# Force npm to run node-gyp also as root, preventing permission denied errors in AWS with npm@5
+unsafe-perm=true
+```
+
+Credit to this [Stack Overflow post](https://stackoverflow.com/questions/46001516/beanstalk-node-js-deployment-node-gyp-fails-due-to-permission-denied/46001517#46001517) for the suggested solution.
