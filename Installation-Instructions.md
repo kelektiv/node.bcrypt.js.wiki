@@ -109,7 +109,7 @@ When deploying to Elastic Beanstalk running Node 8.x, `node-gyp` doesn't have su
 A workaround is to add a `.npmrc` file to the root of your project that will force `node-gyp` to run as root and allow the installation to complete. File contents for `.npmrc`:
 
 ```
-# Force npm to run node-gyp also as root, preventing permission denied errors in AWS with npm@5
+# Force npm to run node-gyp also as root, preventing permission denied errors in AWS with npm@5 or @6
 unsafe-perm=true
 ```
 
