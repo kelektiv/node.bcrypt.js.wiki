@@ -89,7 +89,6 @@ Official Docker images (except the alpine version) for NodeJS contain all build 
 ## Alpine Linux based images
 
 You need the following packages:
-* builds-deps
 * build-base
 * python
 
