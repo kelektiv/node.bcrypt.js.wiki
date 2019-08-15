@@ -1,0 +1,1 @@
+You're probably looking for https://github.com/kelektiv/node.bcrypt.js/wiki/bcrypt-vs-bcrypt.js
