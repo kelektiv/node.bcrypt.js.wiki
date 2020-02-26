@@ -25,6 +25,18 @@ Linux machines come with a large variety of flavors and distributions. We only h
 
 *Note: In all cases, NodeJS 6.x and 7.x were installed from [NodeSource repositories](https://nodejs.org/en/download/package-manager).*
 
+## Opensuse
+Tested on:
+- openSUSE-Tumbleweed-JeOS.x86_64-15.1.0
+
+* `g++` - In order to install a compiler chain to compile the node modules.
+* `make` - Part of compiler toolchain.
+
+This one liner should make sure all required packages are installed:
+````bash
+sudo zypper install gcc-c++ make
+````
+
 ## Ubuntu (and derivatives - Elementary, Linux Mint etc.)
 Tested on:
 - Ubuntu 16.04.2 "Xenial Xerus" x64 (fresh install on AWS, Digital Ocean, Ubuntu Server ISO, Ubuntu desktop)
