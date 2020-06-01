@@ -4,10 +4,10 @@ I installed below based on suggestions on information in [bcrypt-dependencies](h
 
 OpenSSL-Win64 \ Python 2.7.3 \ Windows 7 64-bit SDK \ Microsoft Visual Studio C++ 2012 for Windows Desktop
 
-Still no luck
+Still no luck.
 
-Finally [this](http://stackoverflow.com/a/10568427) worked for me
+Finally, [this](http://stackoverflow.com/a/10568427) worked for me
 
-After building bcrypt from git, dont forget to do an npm install
+After building bcrypt from git, don't forget to do an `npm install`.
 
-thanks
+Thanks.
