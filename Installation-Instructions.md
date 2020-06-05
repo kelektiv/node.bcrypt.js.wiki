@@ -100,6 +100,8 @@ Official Docker images (except the alpine version) for NodeJS contain all build 
 
 ## Alpine Linux based images
 
+From version 4.0.1 we have started to provide pre-build library for musl libc and following recompiling step would be unnecessary. However, it's still experimental release and you may want to have recompiling step to make sure it works for your environment.
+
 You need the following packages:
 * build-base
 * python
