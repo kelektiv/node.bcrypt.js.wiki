@@ -1,1 +1,1 @@
-If you're coming from https://www.npmjs.com/package/bcrypt like I was, this page has been moved to [https://github.com/kelektiv/node.bcrypt.js/wiki/bcrypt-vs-bcrypt.js](https://github.com/kelektiv/node.bcrypt.js/wiki/bcrypt-vs-bcrypt.js)
+If you're coming from https://www.npmjs.com/package/bcrypt-nodejs like I was, this page has been moved to [https://github.com/kelektiv/node.bcrypt.js/wiki/bcrypt-vs-bcrypt.js](https://github.com/kelektiv/node.bcrypt.js/wiki/bcrypt-vs-bcrypt.js)
