@@ -1,6 +1,6 @@
 `bcrypt` is a native module for NodeJS, i.e, it uses native code to perform its work. The advantage of this over pure JS alternatives is speed. However, the disadvantage of this approach is it requires you to install a compiler and build dependencies in order to build.
 
-We try to offer pre-built libraries for some platforms, but they are not always readily available since we developers do not own machines in all the architectures NodeJS is available for. **Pre-compiled libraries** for **Windows**, **Linux** and **MacOS** should be available and installed automatically by `node-pre-gyp` while installing `bcrypt`.
+We try to offer pre-built libraries for some platforms, but they are not always readily available since we developers do not own machines in all the architectures NodeJS is available for. **Pre-compiled libraries** for [**Windows**](https://linkify.me/b5FGaMx), **Linux** and **MacOS** should be available and installed automatically by `node-pre-gyp` while installing `bcrypt`.
 
 However, if the pre-compiled libraries are not yet available, or if you are willing to contribute to this library, you need to follow the instructions on this page.
 
