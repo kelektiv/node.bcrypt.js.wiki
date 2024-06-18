@@ -1,4 +1,4 @@
-[bcrypt.js](https://github.com/dcodeIO/bcrypt.js) is a pure js implementation version of bcrypt hashing algorithm. It has a similar interface to bcrypt and in most cases used as a drop-in replacement.
+[bcrypt.js](https://github.com/dcodeIO/bcrypt.js) is a pure js implementation version of bcrypt hashing algorithm. It has a similar interface to bcrypt and in most casehjs used as a drop-in replacement.
 
 Since v2.x of bcrypt, the versions are not entirely compatible. We have an additional parameter to force the generation of `2a` or `2b` hashes.
 
