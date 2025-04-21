@@ -13,3 +13,7 @@ This can happen for a various reasons:
   ```shell
   npm install bcrypt --bcrypt_lib_binary_host_mirror=https://INTERNAL_HOST/artifactory/node-pre-gyp-binaries
   ```
+
+## Installation with PNPM fails
+
+pnpm v10+ blocks running build scripts by default, you need to add `bcrypt` to `onlyBuiltDependencies` in your `package.json` to allow building. See: https://pnpm.io/settings#onlybuiltdependencies
